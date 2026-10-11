@@ -66,7 +66,7 @@ adding anything, check that it contains:
 
 ## Links
 
-- Program website: <https://sjarso1.github.io/M2-BLIPI-public/>
+- Program website: <https://www.samsonjarso.com/>
 - Repository: <https://github.com/Jarso-Lab/M2-BLIPI-Composites-public>
 
 ## Contact
